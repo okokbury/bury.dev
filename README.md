@@ -1,0 +1,1 @@
+<p align="center"><img src="https://cdn.discordapp.com/attachments/1408103513153863693/1477038174831120434/image.png?ex=69a34e7e&is=69a1fcfe&hm=ad90ec813c58a94b194606cb95dc52b076070dbccbbd58f4ef7e780acb8c2ddc&" alt="bury.dev"></p>
